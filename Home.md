@@ -2,7 +2,7 @@
 
 **BCDLpurple** is a responsive, flexible and user-friendly theme for WordPress based on `underscores` and `Bootstrap 5`. 
 The theme is fully functional, it is under constant development and will be continually updated. 
-Already it is used successfully in some websites. 
+Already it is used successfully with some websites.
 
 Read the wiki for more information about the installation and customization of the theme.
 
