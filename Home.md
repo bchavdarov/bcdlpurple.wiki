@@ -6,17 +6,16 @@ Already it is used successfully with some websites.
 
 Read the wiki for more information about the installation and customization of the theme.
 
-Installation
----------------
+# Installation
 
-### Requirements
+## Requirements
 
 `BCDLpurple` requires the following dependencies:
 
 - [Node.js](https://nodejs.org/)
 - [Composer](https://getcomposer.org/)
 
-### Quick Start
+## Quick Start
 
 Clone or download this repository, change its name to something else (like, say, `something-you-like`), and then you'll need to do a six-step find and replace on the name in all the templates.
 
@@ -38,7 +37,7 @@ $ composer install
 $ npm install
 ```
 
-### Available CLI commands
+## Available CLI commands
 
 `BCDLpurple` comes packed with CLI commands tailored for WordPress theme development:
 
