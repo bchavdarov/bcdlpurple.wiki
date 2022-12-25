@@ -28,7 +28,7 @@ Clone or download this repository, change its name to something else (like, say,
 
 Then, update the stylesheet header in `style.css`, the links in `footer.php` with your own information and rename `_s.pot` from `languages` folder to use the theme's slug. Next, update or delete this readme.
 
-### Setup
+## Setup
 
 To start using all the tools that come with `BCDLpurple`  you need to install the necessary Node.js and Composer dependencies :
 
@@ -55,5 +55,3 @@ $ npm install
 
 Now you're ready to go! The next step is easy to say, but harder to do: Make a beautiful WordPress theme. :purple_heart:
 :thumbsup:
-
-Good luck!
